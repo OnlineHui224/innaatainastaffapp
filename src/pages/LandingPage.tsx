@@ -111,7 +111,7 @@ export default function LandingPage() {
           <div className="flex items-center gap-3">
             <Logo variant="badge" imgClassName="h-8 w-8 rounded bg-white p-0.5" />
             <div className="leading-tight">
-              <p className="text-xs font-semibold">INNA ATAINA TRAVELS</p>
+              <p className="text-xs font-bold">INNA ATAINA TRAVELS</p>
               <p className="text-2xs text-white/40">HajjERP Operations Platform</p>
             </div>
           </div>

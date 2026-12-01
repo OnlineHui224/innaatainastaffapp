@@ -144,7 +144,7 @@ export default function AppLayout() {
           <p className="font-display text-base font-extrabold leading-none tracking-tight text-white">
             HajjERP
           </p>
-          <p className="mt-1 truncate text-2xs font-semibold uppercase tracking-[0.12em] text-white/55">
+          <p className="mt-1 truncate text-2xs font-bold uppercase tracking-[0.12em] text-white/55">
             Inna Ataina Travels
           </p>
         </div>
